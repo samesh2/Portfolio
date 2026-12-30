@@ -1,6 +1,6 @@
 # Samuel Watho - Portfolio Website
 
-A sleek, modern, and visually captivating personal portfolio website for Samuel Watho, a Computer System Engineering graduate and software developer.
+A sleek, modern, and visually captivating personal portfolio website for Samuel Watho, a Computer Systems Engineering graduate and software developer.
 
 ## ✨ Features
 
@@ -8,7 +8,7 @@ A sleek, modern, and visually captivating personal portfolio website for Samuel 
 - **Smooth Animations**: Hover effects, scroll animations, and transitions
 - **Responsive Layout**: Fully optimized for mobile, tablet, and desktop
 - **Glassmorphism Cards**: Modern card designs with glass-like effects
-- **Interactive Elements**: Animated skills progress bars, project cards, and timeline
+- **Interactive Elements**: Project cards and experience timeline
 
 ## 🚀 Quick Start
 
@@ -31,8 +31,8 @@ portfolio/
 
 ### Sections:
 - **Hero**: Bold name display with gradient text, tagline, and social links
-- **About**: Engaging summary and professional statistics
-- **Skills**: 4-column grid with animated progress bars
+- **About**: Professional summary, education and training
+- **Skills**: Business systems, software development, reporting and ICT support
 - **Projects**: Interactive cards featuring projects with tech stacks
 - **Experience**: Timeline-style layout showing professional journey
 - **Contact**: Contact form and social media links
@@ -63,15 +63,13 @@ The website is fully responsive with breakpoints at:
 
 ### Animations
 - **Fade-in on scroll**: All sections appear smoothly as you scroll
-- **Progress bar animations**: Skills bars animate when in view
 - **Card hover effects**: Project cards scale and elevate on hover
-- **Timeline animations**: Experience items reveal sequentially
+- **Timeline animations**: Experience items appear on scroll
 
 ### Interactions
 - **Mobile navigation**: Hamburger menu with smooth transition
-- **Form validation**: Contact form with real-time validation
+- **Form validation**: Browser validation before opening an email draft
 - **Smooth scrolling**: Anchor links with offset for fixed navbar
-- **Notification system**: Form submission feedback
 
 ## 📝 Customization
 
@@ -80,7 +78,7 @@ To customize the portfolio:
 1. **Update personal information**: Modify details in `index.html`
 2. **Change color scheme**: Update CSS variables in `styles.css`
 3. **Add projects**: Modify the projects section in `index.html`
-4. **Update skills**: Change skill percentages in `index.html`
+4. **Update skills**: Edit skill descriptions in `index.html`
 
 ## 🚀 Deployment
 
@@ -99,7 +97,7 @@ MIT License - Feel free to use this template for your own portfolio!
 - Email: wathosamuel@gmail.com
 - Phone: +254 790 261 628
 - GitHub: https://github.com/samesh2/
-- LinkedIn: https://www.linkedin.com/in/samuel-watho-495872225/
+- LinkedIn: https://www.linkedin.com/in/samuel-watho-683b3142a/
 - WhatsApp: https://wa.me/254790261628
 
 ## 🌟 Preview

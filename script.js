@@ -3,7 +3,6 @@ const navbar = document.querySelector('.navbar');
 const hamburger = document.querySelector('.hamburger');
 const navLinks = document.querySelector('.nav-links');
 const navItems = document.querySelectorAll('.nav-links a');
-const skillProgress = document.querySelectorAll('.skill-progress');
 const contactForm = document.querySelector('.contact-form');
 
 // ===== Navbar Scroll Effect =====
@@ -47,34 +46,8 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// ===== Scroll Animations for Skills Progress Bars =====
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -100px 0px'
-};
-
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            const progressBar = entry.target;
-            const width = progressBar.style.width;
-            progressBar.style.width = '0';
-            
-            setTimeout(() => {
-                progressBar.style.width = width;
-            }, 100);
-            
-            observer.unobserve(progressBar);
-        }
-    });
-}, observerOptions);
-
-skillProgress.forEach(progress => {
-    observer.observe(progress);
-});
-
 // ===== Scroll Animations for Fade In =====
-const fadeElements = document.querySelectorAll('.about-text, .stat-card, .skill-category, .project-card, .timeline-item');
+const fadeElements = document.querySelectorAll('.about-text, .skill-category, .project-card, .timeline-item');
 
 const fadeObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -95,116 +68,17 @@ fadeElements.forEach(element => {
     fadeObserver.observe(element);
 });
 
-// ===== Timeline Item Animation =====
-const timelineItems = document.querySelectorAll('.timeline-item');
-
-const timelineObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateX(0)';
-        }
-    });
-}, {
-    threshold: 0.2
-});
-
-timelineItems.forEach((item, index) => {
-    item.style.opacity = '0';
-    item.style.transform = index % 2 === 0 ? 'translateX(-30px)' : 'translateX(30px)';
-    item.style.transition = `opacity 0.6s ease ${index * 0.2}s, transform 0.6s ease ${index * 0.2}s`;
-    timelineObserver.observe(item);
-});
-
-// ===== Contact Form Handling =====
+// Open a draft so the visitor can review and send it in their email app.
 if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        
-        const formData = new FormData(contactForm);
-        const data = Object.fromEntries(formData);
-        
-        // Form validation
-        const errors = [];
-        if (!data.name.trim()) errors.push('Name is required');
-        if (!data.email.trim() || !isValidEmail(data.email)) errors.push('Valid email is required');
-        if (!data.subject.trim()) errors.push('Subject is required');
-        if (!data.message.trim()) errors.push('Message is required');
-        
-        if (errors.length > 0) {
-            showNotification(errors.join('\n'), 'error');
-            return;
-        }
-        
-        // Simulate form submission
-        const submitBtn = contactForm.querySelector('button[type="submit"]');
-        const originalText = submitBtn.textContent;
-        submitBtn.textContent = 'Sending...';
-        submitBtn.disabled = true;
-        
-        setTimeout(() => {
-            showNotification('Message sent successfully!', 'success');
-            contactForm.reset();
-            submitBtn.textContent = originalText;
-            submitBtn.disabled = false;
-        }, 1500);
+    contactForm.addEventListener('submit', event => {
+        event.preventDefault();
+        const data = new FormData(contactForm);
+        const subject = encodeURIComponent(data.get('subject'));
+        const body = encodeURIComponent(
+            data.get('message') + '\r\n\r\n' + data.get('name') + ' <' + data.get('email') + '>'
+        );
+        window.location.href = 'mailto:wathosamuel@gmail.com?subject=' + subject + '&body=' + body;
     });
-}
-
-// ===== Email Validation =====
-function isValidEmail(email) {
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    return emailRegex.test(email);
-}
-
-// ===== Notification System =====
-function showNotification(message, type) {
-    // Remove existing notification if any
-    const existingNotification = document.querySelector('.notification');
-    if (existingNotification) {
-        existingNotification.remove();
-    }
-    
-    const notification = document.createElement('div');
-    notification.className = `notification ${type}`;
-    notification.textContent = message;
-    
-    // Styles
-    Object.assign(notification.style, {
-        position: 'fixed',
-        top: '20px',
-        right: '20px',
-        padding: '1rem 1.5rem',
-        borderRadius: '0.5rem',
-        color: 'white',
-        fontWeight: '500',
-        zIndex: '10000',
-        transform: 'translateX(100%)',
-        transition: 'transform 0.3s ease',
-        maxWidth: '300px',
-        wordWrap: 'break-word'
-    });
-    
-    if (type === 'success') {
-        notification.style.background = '#10b981';
-    } else if (type === 'error') {
-        notification.style.background = '#ef4444';
-    }
-    
-    document.body.appendChild(notification);
-    
-    // Slide in animation
-    setTimeout(() => {
-        notification.style.transform = 'translateX(0)';
-    }, 100);
-    
-    // Auto remove after 3 seconds
-    setTimeout(() => {
-        notification.style.transform = 'translateX(100%)';
-        setTimeout(() => {
-            notification.remove();
-        }, 300);
-    }, 3000);
 }
 
 // ===== Project Card Hover Animation Enhancement =====
