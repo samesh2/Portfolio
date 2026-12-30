@@ -5,326 +5,349 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Samuel Watho, founder of TechnosWorld, builds inventory and sales software and supports business and school information systems in Kenya.">
     <title>Samuel Watho - Software Developer &amp; ICT Support Specialist</title>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
+    <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">SamTech</div>
-            <ul class="nav-links">
-                <li><a href="#hero">Home</a></li>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <symbol id="code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></symbol>
+        <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+        <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+        <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"/></symbol>
+        <symbol id="case" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12q10 4 20 0M12 13v3"/></symbol>
+        <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+        <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+        <symbol id="phone" viewBox="0 0 24 24"><path d="M7 2H4a2 2 0 0 0-2 2 20 20 0 0 0 18 18 2 2 0 0 0 2-2v-3l-6-3-2 2a17 17 0 0 1-6-6l2-2Z"/></symbol>
+        <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 2h18a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm2 7h3v10H5Zm1.5-4.9a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM10 9v10h3v-5.1c0-3 3.4-3 3.4 0V19h3v-5.9c0-4.8-4.6-5.3-6.5-2.8V9Z"/></symbol>
+        <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9a11.3 11.3 0 0 0-3.6 22c.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.5-.3-5.2-1.3-5.2-5.6 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.6 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1a4.5 4.5 0 0 1 1.2 3.1c0 4.4-2.7 5.3-5.2 5.6.4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.6A11.3 11.3 0 0 0 12 .9Z"/></symbol>
+        <symbol id="whatsapp" viewBox="0 0 24 24"><path d="M3.7 17.2A10 10 0 1 1 7 20.6L2 22Z"/><path fill="currentColor" stroke="none" d="M8.4 6.6c.6 0 .9.1 1.1.6l1 2.3c.2.5-.1.9-.9 1.7.9 1.6 1.9 2.6 3.8 3.4l1.2-1.4c.3-.3.5-.2 1-.1l2.4 1.2c.5.3 0 1.9-.6 2.4-1.7 1.5-5.2 0-7.7-2.2-2.2-2-4.2-5.3-2.5-7.2.4-.5.7-.7 1.2-.7Z"/></symbol>
+        <symbol id="database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3.5"/><path d="M3 5v14c0 4.6 18 4.6 18 0V5M3 12c0 4.6 18 4.6 18 0"/></symbol>
+        <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5Z M5 11v6q7 5 14 0v-6m3-1v6"/></symbol>
+        <symbol id="layers" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    </svg>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="navbar">
+        <nav class="container" aria-label="Main">
+            <a class="brand" href="#hero" aria-label="SamTech home"><svg aria-hidden="true"><use href="#code"/></svg>SamTech</a>
+            <button class="hamburger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Toggle navigation"><span></span><span></span></button>
+            <ul class="nav-links" id="menu">
+                <li><a href="#hero" aria-current="location">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
+            <a href="#contact" class="talk">Let's talk <svg aria-hidden="true"><use href="#out"/></svg></a>
+        </nav>
+    </header>
+    <main id="main">
+        <section id="hero" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <p class="eyebrow">Hello, I'm</p>
+                    <h1>Samuel <span>Watho</span></h1>
+                    <p class="role">Software Developer <span>&amp;</span> ICT Support Specialist</p>
+                    <p class="intro">At TechnosWorld, I build sales and inventory software for Kenyan businesses and support the teams who use it.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View projects <svg aria-hidden="true"><use href="#right"/></svg></a>
+                        <a href="#experience" class="btn btn-secondary"><svg aria-hidden="true"><use href="#case"/></svg> Experience</a>
+                    </div>
+                    <div class="meta">
+                        <div class="socials">
+                            <a href="https://github.com/samesh2" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg></a>
+                            <a href="https://www.linkedin.com/in/samuel-watho-683b3142a/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+                            <a href="https://wa.me/254790261628" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#whatsapp"/></svg></a>
+                            <a href="mailto:wathosamuel@gmail.com" aria-label="Email"><svg aria-hidden="true"><use href="#mail"/></svg></a>
+                        </div>
+                        <span class="location"><svg aria-hidden="true"><use href="#pin"/></svg> Kerugoya, Kenya</span>
+                    </div>
+                </div>
+                <div class="portrait">
+                    <div class="orbit" aria-hidden="true"></div>
+                    <div class="frame">
+                        <img src="WhatsApp%20Image%202026-12-30%20at%2004.46.29.jpeg" alt="Samuel Watho in his Kirinyaga University graduation gown" width="992" height="1600" fetchpriority="high">
+                    </div>
+                    <span class="token token-code" aria-hidden="true"><svg><use href="#code"/></svg></span>
+                    <span class="token token-data" aria-hidden="true"><svg><use href="#database"/></svg></span>
+                </div>
             </div>
-        </div>
-    </nav>
+        </section>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    <span class="name">Samuel Watho</span>
-                    <span class="title">Software Developer &amp; ICT Support Specialist</span>
-                </h1>
-                <p class="hero-tagline">I build inventory and sales systems at TechnosWorld and help teams use them in their daily work.</p>
-                <div class="hero-buttons">
-                    <a href="#experience" class="btn btn-primary">View Experience</a>
-                    <a href="#projects" class="btn btn-secondary">View Projects</a>
-                </div>
-                <div class="hero-socials">
-                    <a href="mailto:wathosamuel@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                    <a href="https://github.com/samesh2" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/samuel-watho-683b3142a/" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://wa.me/254790261628" aria-label="WhatsApp" target="_blank"><i class="fab fa-whatsapp"></i></a>
-                </div>
+        <div class="stack">
+            <div class="container">
+                <span class="stack-title">Tech stack</span>
+                <ul>
+                    <li><b class="ts">TS</b>TypeScript</li>
+                    <li><b class="next">N</b>Next.js</li>
+                    <li><b class="php">php</b>PHP</li>
+                    <li><svg viewBox="0 0 32 32" aria-hidden="true" class="python"><path d="M15 1Q7 1 7 6v4h9v1H5q-5 0-5 7t5 7h2v-4q0-5 5-5h9q4 0 4-5V6q0-5-10-5ZM11 4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 1 1 0-3Z"/><path transform="rotate(180 16 16) translate(0 -1)" d="M15 1Q7 1 7 6v4h9v1H5q-5 0-5 7t5 7h2v-4q0-5 5-5h9q4 0 4-5V6q0-5-10-5ZM11 4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 1 1 0-3Z"/></svg>Python</li>
+                    <li><svg aria-hidden="true"><use href="#database"/></svg>PostgreSQL</li>
+                    <li><svg viewBox="0 0 24 24" aria-hidden="true" class="git"><rect x="4" y="4" width="16" height="16" rx="2" transform="rotate(45 12 12)"/><path d="m8 4 8 8m-5-5v10"/><circle cx="11" cy="8" r="1"/><circle cx="16" cy="12" r="1"/><circle cx="11" cy="17" r="1"/></svg>Git</li>
+                </ul>
             </div>
         </div>
-        <div class="scroll-indicator">
-            <i class="fas fa-chevron-down"></i>
-        </div>
-    </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About Me</h2>
-                <div class="title-underline"></div>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>I founded TechnosWorld in 2025. When I work with a business, I start by asking how staff record a sale, receive a delivery or investigate a stock discrepancy. Those conversations shape the database, reports and permissions I build.</p>
-                    <p>My background in technical support and training also shapes how I maintain software. I test reported issues, document recurring problems and walk users through the steps they need to complete their work.</p>
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Selected work</p>
+                    <h2>Featured projects</h2>
                 </div>
-                <div class="education">
-                    <h3>Education &amp; Training</h3>
-                    <p><strong>BSc in Computer Systems Engineering</strong><br>Kirinyaga University &middot; 2021&ndash;2025</p>
-                    <ul>
-                        <li>Power BI: Dashboards for Beginners &middot; LinkedIn Learning, 2026</li>
-                        <li>Python Essentials 1, JavaScript Essentials 1 and Getting Started with Cisco Packet Tracer &middot; Cisco Networking Academy, 2026</li>
-                        <li>Professional Software Development &middot; Power Learn Project, 2024</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Experience</h2>
-                <div class="title-underline"></div>
-            </div>
-            <div class="timeline">
-                <article class="timeline-item">
-                    <div class="timeline-date">Jan 2025 &ndash; Present</div>
-                    <div class="timeline-content">
-                        <h3>Founder &amp; Software Developer</h3>
-                        <p class="timeline-company">TechnosWorld</p>
-                        <ul class="timeline-description">
-                            <li>Develop TechPoint POS to connect sales, stock records and reporting for multiple businesses.</li>
-                            <li>Gather requirements from users and translate them into database workflows and role permissions.</li>
-                            <li>Support deployments, investigate reported issues and maintain application records.</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="timeline-item">
-                    <div class="timeline-date">Jun 2025 &ndash; Jan 2026</div>
-                    <div class="timeline-content">
-                        <h3>Software Development Intern</h3>
-                        <p class="timeline-company">Hamzone Technologies</p>
-                        <ul class="timeline-description">
-                            <li>Helped build and test a school management system for student and administrative records.</li>
-                            <li>Worked with the team to debug database workflows and turn school administrative requirements into software features.</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="timeline-item">
-                    <div class="timeline-date">Jun 2024 &ndash; Sep 2024</div>
-                    <div class="timeline-content">
-                        <h3>Client Support &amp; Technical Operations</h3>
-                        <p class="timeline-company">Lish AI</p>
-                        <ul class="timeline-description">
-                            <li>Helped users troubleshoot platform issues and answered technical questions.</li>
-                            <li>Tested features, maintained support documentation and escalated recurring issues to the technical team.</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="timeline-item">
-                    <div class="timeline-date">Jun 2023 &ndash; Sep 2023</div>
-                    <div class="timeline-content">
-                        <h3>AI Trainer &amp; Curriculum Facilitator</h3>
-                        <p class="timeline-company">AI Sprouts Africa</p>
-                        <ul class="timeline-description">
-                            <li>Prepared digital skills lessons and guided learners through hands-on exercises.</li>
-                        </ul>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Technical Skills</h2>
-                <div class="title-underline"></div>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Business systems</h3>
-                    <p>Point-of-sale workflows, inventory control, user permissions and requirements gathering.</p>
-                </div>
-                <div class="skill-category">
-                    <h3>Software development</h3>
-                    <p>PHP, Laravel, JavaScript, TypeScript, Next.js, Python, REST APIs and Git.</p>
-                </div>
-                <div class="skill-category">
-                    <h3>Data &amp; reporting</h3>
-                    <p>SQL, MySQL, PostgreSQL, Prisma, operational reports and introductory Power BI.</p>
-                </div>
-                <div class="skill-category">
-                    <h3>ICT support</h3>
-                    <p>User training, troubleshooting, feature testing, documentation and issue escalation.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="title-underline"></div>
-            </div>
-            <div class="projects-grid">
-                <article class="project-card">
-                    <div class="project-image" aria-hidden="true">
-                        <i class="fas fa-barcode"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>ShelfGuard</h3>
-                        <p>I built ShelfGuard for Kenyan supermarkets. Staff scan deliveries and track which batches expire first. Managers compare physical counts with stock records and see the value of missing stock in KES.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Next.js</span>
-                            <span class="tech-tag">TypeScript</span>
-                            <span class="tech-tag">Tailwind CSS</span>
-                            <span class="tech-tag">Prisma</span>
-                            <span class="tech-tag">PostgreSQL</span>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="preview shelfguard" aria-hidden="true">
+                            <div class="browser"><img loading="lazy" width="1280" height="800" src="assets/shelfguard.jpg" alt=""></div>
                         </div>
-                        <div class="project-links">
-                            <a href="https://shelf-guard.vercel.app" class="project-link" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Open ShelfGuard
-                            </a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <div class="project-image" aria-hidden="true"><i class="fas fa-globe"></i></div>
-                    <div class="project-content">
-                        <h3>TechnosWorld</h3>
-                        <p>I built the website for our technology company in Kutus, Kenya. Business owners can explore our services through examples such as restaurant bookings and SACCO member portals, then contact our team to discuss a project.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Company website</span>
-                            <span class="tech-tag">Service catalogue</span>
-                            <span class="tech-tag">WhatsApp</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://www.technosworld.co.ke/" class="project-link" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Visit TechnosWorld
-                            </a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <div class="project-image" aria-hidden="true"><i class="fas fa-cash-register"></i></div>
-                    <div class="project-content">
-                        <h3>TechPoint POS</h3>
-                        <p>I develop TechPoint POS at TechnosWorld for Kenyan retailers. Shop staff can record sales, accept M-Pesa payments and issue receipts. Owners can track stock and review sales reports in the same system.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">SaaS</span>
-                            <span class="tech-tag">M-Pesa</span>
-                            <span class="tech-tag">Inventory management</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://www.techpointpos.co.ke/" class="project-link" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Visit TechPoint POS
-                            </a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <div class="project-image" aria-hidden="true"><i class="fas fa-school"></i></div>
-                    <div class="project-content">
-                        <h3>School Management System</h3>
-                        <p>At Hamzone Technologies, I contributed to modules for admissions, attendance, fees and examinations. I also worked on reports and user roles for staff managing student records.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Team project</span>
-                            <span class="tech-tag">Hamzone Technologies</span>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <div class="title-underline"></div>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Let's Work Together</h3>
-                    <p>Have a software development or ICT support role in mind? Tell me about your team and the problem you need help solving.</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div class="contact-text">
-                                <span class="contact-label">Email</span>
-                                <a class="contact-value" href="mailto:wathosamuel@gmail.com">wathosamuel@gmail.com</a>
+                        <div class="project-content">
+                            <h3>ShelfGuard</h3>
+                            <p>I built ShelfGuard for Kenyan supermarkets. Staff scan deliveries and track which batches expire first. Managers compare physical counts with stock records and see the value of missing stock in KES.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Next.js</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">Tailwind CSS</span>
+                                <span class="tech-tag">Prisma</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://shelf-guard.vercel.app" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    Open ShelfGuard
+                                 <svg aria-hidden="true"><use href="#out"/></svg></a>
                             </div>
                         </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <div class="contact-text">
-                                <span class="contact-label">Phone</span>
-                                <a class="contact-value" href="tel:+254790261628">+254 790 261 628</a>
+                    </article>
+                    <article class="project-card">
+                        <div class="preview technosworld" aria-hidden="true">
+                            <div class="browser"><img loading="lazy" width="1280" height="800" src="assets/technosworld.jpg" alt=""></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>TechnosWorld</h3>
+                            <p>I built the website for our technology company in Kutus, Kenya. Business owners can explore our services through examples such as restaurant bookings and SACCO member portals, then contact our team to discuss a project.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Company website</span>
+                                <span class="tech-tag">Service catalogue</span>
+                                <span class="tech-tag">WhatsApp</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://www.technosworld.co.ke/" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    Visit TechnosWorld
+                                 <svg aria-hidden="true"><use href="#out"/></svg></a>
                             </div>
                         </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div class="contact-text">
-                                <span class="contact-label">Location</span>
-                                <span class="contact-value">Kerugoya, Kirinyaga County, Kenya</span>
+                    </article>
+                    <article class="project-card">
+                        <div class="preview techpoint" aria-hidden="true">
+                            <div class="browser"><img loading="lazy" width="1280" height="800" src="assets/techpoint.jpg" alt=""></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>TechPoint POS</h3>
+                            <p>I develop TechPoint POS at TechnosWorld for Kenyan retailers. Shop staff can record sales, accept M-Pesa payments and issue receipts. Owners can track stock and review sales reports in the same system.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">SaaS</span>
+                                <span class="tech-tag">M-Pesa</span>
+                                <span class="tech-tag">Inventory management</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://www.techpointpos.co.ke/" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    Visit TechPoint POS
+                                 <svg aria-hidden="true"><use href="#out"/></svg></a>
                             </div>
                         </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="preview school" aria-hidden="true">
+                            <div class="records">
+                                <svg><use href="#cap"/></svg>
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>School Management System</h3>
+                            <p>At Hamzone Technologies, I contributed to modules for admissions, attendance, fees and examinations. I also worked on reports and user roles for staff managing student records.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Team project</span>
+                                <span class="tech-tag">Hamzone Technologies</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Background</p>
+                    <h2>About me</h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>I founded TechnosWorld in 2025. When I work with a business, I start by asking how staff record a sale, receive a delivery or investigate a stock discrepancy. Those conversations shape the database, reports and permissions I build.</p>
+                        <p>My background in technical support and training also shapes how I maintain software. I test reported issues, document recurring problems and walk users through the steps they need to complete their work.</p>
                     </div>
-                    <div class="contact-socials">
-                        <a href="https://github.com/samesh2" class="social-link" target="_blank" aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/samuel-watho-683b3142a/" class="social-link" target="_blank" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://wa.me/254790261628" class="social-link" target="_blank" aria-label="WhatsApp">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
-                        <a href="mailto:wathosamuel@gmail.com" class="social-link" target="_blank" aria-label="Email">
-                            <i class="fas fa-envelope"></i>
-                        </a>
+                    <div class="education">
+                        <h3>Education &amp; Training</h3>
+                        <p><strong>BSc in Computer Systems Engineering</strong><br>Kirinyaga University &middot; 2021&ndash;2025</p>
+                        <ul>
+                            <li>Power BI: Dashboards for Beginners &middot; LinkedIn Learning, 2026</li>
+                            <li>Python Essentials 1, JavaScript Essentials 1 and Getting Started with Cisco Packet Tracer &middot; Cisco Networking Academy, 2026</li>
+                            <li>Professional Software Development &middot; Power Learn Project, 2024</li>
+                        </ul>
                     </div>
                 </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" aria-label="Name" id="name" name="name" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" aria-label="Email" id="email" name="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" aria-label="Subject" id="subject" name="subject" placeholder="Subject" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea aria-label="Message" id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Open Email Draft</button>
-                </form>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer class="footer">
+        <section id="experience" class="experience">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Career</p>
+                    <h2>Experience</h2>
+                </div>
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-date">Jan 2025 &ndash; Present</div>
+                        <div class="timeline-content">
+                            <h3>Founder &amp; Software Developer</h3>
+                            <p class="timeline-company">TechnosWorld</p>
+                            <ul class="timeline-description">
+                                <li>Develop TechPoint POS to connect sales, stock records and reporting for multiple businesses.</li>
+                                <li>Gather requirements from users and translate them into database workflows and role permissions.</li>
+                                <li>Support deployments, investigate reported issues and maintain application records.</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-date">Jun 2025 &ndash; Jan 2026</div>
+                        <div class="timeline-content">
+                            <h3>Software Development Intern</h3>
+                            <p class="timeline-company">Hamzone Technologies</p>
+                            <ul class="timeline-description">
+                                <li>Helped build and test a school management system for student and administrative records.</li>
+                                <li>Worked with the team to debug database workflows and turn school administrative requirements into software features.</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-date">Jun 2024 &ndash; Sep 2024</div>
+                        <div class="timeline-content">
+                            <h3>Client Support &amp; Technical Operations</h3>
+                            <p class="timeline-company">Lish AI</p>
+                            <ul class="timeline-description">
+                                <li>Helped users troubleshoot platform issues and answered technical questions.</li>
+                                <li>Tested features, maintained support documentation and escalated recurring issues to the technical team.</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-date">Jun 2023 &ndash; Sep 2023</div>
+                        <div class="timeline-content">
+                            <h3>AI Trainer &amp; Curriculum Facilitator</h3>
+                            <p class="timeline-company">AI Sprouts Africa</p>
+                            <ul class="timeline-description">
+                                <li>Prepared digital skills lessons and guided learners through hands-on exercises.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Expertise</p>
+                    <h2>Technical skills</h2>
+                </div>
+                <div class="skills-grid">
+                    <article class="skill-category">
+                        <svg aria-hidden="true"><use href="#layers"/></svg>
+                        <h3>Business systems</h3>
+                        <p>Point-of-sale workflows, inventory control, user permissions and requirements gathering.</p>
+                    </article>
+                    <article class="skill-category">
+                        <svg aria-hidden="true"><use href="#code"/></svg>
+                        <h3>Software development</h3>
+                        <p>PHP, Laravel, JavaScript, TypeScript, Next.js, Python, REST APIs and Git.</p>
+                    </article>
+                    <article class="skill-category">
+                        <svg aria-hidden="true"><use href="#database"/></svg>
+                        <h3>Data &amp; reporting</h3>
+                        <p>SQL, MySQL, PostgreSQL, Prisma, operational reports and introductory Power BI.</p>
+                    </article>
+                    <article class="skill-category">
+                        <svg aria-hidden="true"><use href="#phone"/></svg>
+                        <h3>ICT support</h3>
+                        <p>User training, troubleshooting, feature testing, documentation and issue escalation.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Contact</p>
+                    <h2>Get in touch</h2>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's Work Together</h3>
+                        <p>Have a software development or ICT support role in mind? Tell me about your team and the problem you need help solving.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <svg aria-hidden="true"><use href="#mail"/></svg>
+                                <div class="contact-text">
+                                    <span class="contact-label">Email</span>
+                                    <a class="contact-value" href="mailto:wathosamuel@gmail.com">wathosamuel@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <svg aria-hidden="true"><use href="#phone"/></svg>
+                                <div class="contact-text">
+                                    <span class="contact-label">Phone</span>
+                                    <a class="contact-value" href="tel:+254790261628">+254 790 261 628</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <svg aria-hidden="true"><use href="#pin"/></svg>
+                                <div class="contact-text">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Kerugoya, Kirinyaga County, Kenya</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="socials">
+                            <a href="https://github.com/samesh2" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg></a>
+                            <a href="https://www.linkedin.com/in/samuel-watho-683b3142a/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+                            <a href="https://wa.me/254790261628" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#whatsapp"/></svg></a>
+                            <a href="mailto:wathosamuel@gmail.com" aria-label="Email"><svg aria-hidden="true"><use href="#mail"/></svg></a>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" aria-label="Name" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" aria-label="Email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" aria-label="Subject" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea aria-label="Message" id="message" name="message" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Open email draft <svg aria-hidden="true"><use href="#out"/></svg></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
         <div class="container">
             <p>&copy; 2026 Samuel Watho. All rights reserved.</p>
+            <a href="#hero">Back to top <svg aria-hidden="true"><use href="#up"/></svg></a>
         </div>
     </footer>
-
-    <script src="script.js"></script>
 </body>
 </html>

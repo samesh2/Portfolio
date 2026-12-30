@@ -1,92 +1,18 @@
 # Samuel Watho - Portfolio Website
 
-A sleek, modern, and visually captivating personal portfolio website for Samuel Watho, a Computer Systems Engineering graduate and software developer.
+Samuel Watho is a software developer and ICT support specialist based in Kerugoya, Kenya. This site showcases ShelfGuard, TechnosWorld, TechPoint POS and his work on a school management system.
 
-## ✨ Features
+## Local preview
 
-- **Dark Theme Design**: Professional dark theme with vibrant blue/purple accents
-- **Smooth Animations**: Hover effects, scroll animations, and transitions
-- **Responsive Layout**: Fully optimized for mobile, tablet, and desktop
-- **Glassmorphism Cards**: Modern card designs with glass-like effects
-- **Interactive Elements**: Project cards and experience timeline
+Open `index.html` in a browser. The portfolio uses plain HTML, CSS and JavaScript. Fonts, project previews and the graduation portrait load locally.
 
-## 🚀 Quick Start
+## Editing and deployment
 
-1. Clone or download this repository
-2. Open `index.html` in your browser
-3. Enjoy exploring the portfolio!
-
-## 📁 Project Structure
-
-```
-portfolio/
-├── index.html         # Main HTML file with all sections
-├── styles.css         # Complete styling and animations
-├── script.js          # JavaScript for interactivity
-├── README.md          # This README file
-└── portfolio-screenshot.png # Website screenshot
-```
-
-## 🎨 Design Highlights
-
-### Sections:
-- **Hero**: Bold name display with gradient text, tagline, and social links
-- **About**: Professional summary, education and training
-- **Skills**: Business systems, software development, reporting and ICT support
-- **Projects**: Interactive cards featuring projects with tech stacks
-- **Experience**: Timeline-style layout showing professional journey
-- **Contact**: Contact form and social media links
-
-### Technologies:
-- **HTML5**: Semantic markup
-- **CSS3**: Modern styling with custom properties and animations
-- **JavaScript**: Interactivity and scroll animations
-- **Font Awesome**: Icons
-- **Google Fonts (Inter)**: Typography
-
-## 💻 Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers
-
-## 📱 Responsive Design
-
-The website is fully responsive with breakpoints at:
-- Mobile: < 480px
-- Tablet: < 768px
-- Desktop: > 768px
-
-## 🎯 Key Features
-
-### Animations
-- **Fade-in on scroll**: All sections appear smoothly as you scroll
-- **Card hover effects**: Project cards scale and elevate on hover
-- **Timeline animations**: Experience items appear on scroll
-
-### Interactions
-- **Mobile navigation**: Hamburger menu with smooth transition
-- **Form validation**: Browser validation before opening an email draft
-- **Smooth scrolling**: Anchor links with offset for fixed navbar
-
-## 📝 Customization
-
-To customize the portfolio:
-
-1. **Update personal information**: Modify details in `index.html`
-2. **Change color scheme**: Update CSS variables in `styles.css`
-3. **Add projects**: Modify the projects section in `index.html`
-4. **Update skills**: Edit skill descriptions in `index.html`
-
-## 🚀 Deployment
-
-You can deploy this portfolio website to:
-- GitHub Pages
-- Netlify
-- Vercel
-- Any web hosting service
+- Edit `index.html` to update projects, experience, skills and contact details.
+- Keep the original portrait JPEG alongside `index.html`. Its circular crop is defined by `.frame img` in `styles.css`.
+- Include `assets/` when deploying. It contains screenshots, Manrope and Inter font files, and their respective licenses.
+- The navigation highlights the current section. The contact form opens the visitor's email application with a draft for review.
+- Deploy the repository as a static site with the root as the publishing directory.
 
 ## 📄 License
 
