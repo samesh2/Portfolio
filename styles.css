@@ -508,6 +508,19 @@ section {
     flex-direction: column;
 }
 
+@media (min-width: 768px) {
+    .project-card:only-child {
+        flex-direction: row;
+        width: min(100%, 960px);
+        justify-self: center;
+    }
+
+    .project-card:only-child .project-image {
+        flex: 0 0 30%;
+        height: auto;
+    }
+}
+
 .project-card:hover {
     transform: translateY(-8px);
     box-shadow: var(--shadow-xl);
