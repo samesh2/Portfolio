@@ -155,7 +155,7 @@ h1 span {
 }
 .role span { color: var(--primary-color); }
 .intro { margin: 20px 0 31px; color: var(--muted); max-width: 490px; font-size: 1.09rem; text-wrap: pretty; }
-.hero-buttons { gap: 16px; }
+.hero-buttons { gap: 16px; flex-wrap: wrap; }
 .btn { min-height: 52px; padding: 0 25px; }
 .btn:hover, .talk:hover { transform: translateY(-3px); box-shadow: 0 8px 32px #2766ff3a; }
 .btn-primary {
@@ -322,6 +322,42 @@ h3 { font-size: 1.42rem; letter-spacing: -.035em; }
 .project-links { margin-top: auto; }
 .project-link { font-weight: 600; gap: 8px; color: var(--primary-color); }
 .project-link:hover { text-decoration: underline; text-underline-offset: 5px; }
+.more-work {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px 44px;
+    padding: clamp(22px, 3vw, 36px);
+    margin-top: 30px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: linear-gradient(110deg, #00d4ff0c, #7c3aed1c);
+}
+.more-work > div:first-child { flex: 1 1 370px; }
+.more-work p { color: var(--muted); margin-top: 10px; max-width: 64ch; }
+.work-actions { display: grid; gap: 8px; }
+.work-actions a, .education a { min-height: 40px; }
+.education a { margin-top: 16px; width: fit-content; }
+.document-grid {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: clamp(32px, 6vw, 88px);
+}
+.document-grid h3 { margin-bottom: 15px; }
+.document-grid a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    padding-block: 18px;
+    border-top: 1px solid var(--border);
+    font-weight: 600;
+    line-height: 1.5;
+}
+.document-grid a:last-child { border-bottom: 1px solid var(--border); }
+.document-grid small { display: block; margin-top: 5px; color: var(--muted); font-weight: 400; }
+.document-grid svg, .document-grid a:hover { color: var(--primary-color); }
 .about-content, .contact-content { gap: 8%; }
 .about-text { font-size: 1.15rem; color: #d4dbef; }
 .about-text p + p, .education p { margin-top: 16px; }
@@ -368,6 +404,7 @@ footer a { gap: 8px; flex-shrink: 0; }
 
 @media (max-width: 1080px) {
     .container { width: 90%; }
+    .nav-links { gap: 20px; }
     .intro { font-size: 1rem; width: 92%; }
     .hero-inner { min-height: 0; }
     .stack .container { gap: 20px; }
@@ -375,7 +412,7 @@ footer a { gap: 8px; flex-shrink: 0; }
 }
 @media (max-width: 880px) {
     :root { --bar: 70px; }
-    .nav-links { gap: 18px; font-size: .86rem; }
+    .nav-links { gap: 12px; font-size: .82rem; }
     .brand { font-size: 1.28rem; }
     .btn, .talk { padding-inline: 17px; font-size: .87rem; }
     .btn { min-height: 48px; }
@@ -430,7 +467,7 @@ footer a { gap: 8px; flex-shrink: 0; }
     .stack ul { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px 8px; }
     .stack li { flex-direction: column; gap: 6px; font-size: .82rem; }
     .stack .container { padding-block: 24px; }
-    .projects-grid, .skills-grid, .about-content, .contact-content { grid-template-columns: minmax(0,1fr); gap: 28px; }
+    .projects-grid, .skills-grid, .about-content, .contact-content, .document-grid { grid-template-columns: minmax(0,1fr); gap: 28px; }
     .section-header { margin-bottom: 26px; }
     .about-text { font-size: 1rem; }
     .timeline-item { grid-template-columns: 1fr; }

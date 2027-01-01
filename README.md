@@ -11,6 +11,8 @@ Open `index.html` in a browser. The portfolio uses plain HTML, CSS and JavaScrip
 - Edit `index.html` to update projects, experience, skills and contact details.
 - Keep the original portrait JPEG alongside `index.html`. Its circular crop is defined by `.frame img` in `styles.css`.
 - Include `assets/` when deploying. It contains screenshots, Manrope and Inter font files, and their respective licenses.
+- The `documents/` folder contains public downloads. The original PDFs at the repository root are ignored by Git. Check the public copies before publishing, especially the full degree records.
+- The project access link opens a prefilled email. Access to private repositories requires separate approval on GitHub.
 - The navigation highlights the current section. The contact form opens the visitor's email application with a draft for review.
 - Deploy the repository as a static site with the root as the publishing directory.
 
